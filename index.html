@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAU&rsquo;Z BLEND</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <strong>JAU&rsquo;Z BLEND</strong>
+      <div>
+        <a href="#menu">Shop</a>
+        <a href="#receipt">Receipt</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="tag">Open 6:00 PM - 11:00 PM Daily</p>
+      <h1>JAU&rsquo;Z BLEND</h1>
+      <p>Your perfect night coffee spot &#129294;</p>
+      <a class="button" href="#menu">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>Cozy coffee for chill nights</h2>
+      <p>
+        Visit JAU&rsquo;Z BLEND for warm drinks, soft lighting, and a relaxing evening coffee experience
+        in Northville 15 Tiange, Cutud, Angeles City.
+      </p>
+    </section>
+
+    <section class="shop" id="menu">
+      <p class="tag">Shop</p>
+      <h2>Our drinks</h2>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="images/biscofflatte.jpg" alt="Biscoff Latte">
+          <h3>Biscoff Latte</h3>
+          <p>PHP 110</p>
+          <button type="button" data-drink="Biscoff Latte" data-price="110">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/caramelmicchiato.jpg" alt="Caramel Micchiato">
+          <h3>Caramel Micchiato</h3>
+          <p>PHP 90</p>
+          <button type="button" data-drink="Caramel Micchiato" data-price="90">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/oreomatcha.jpg" alt="Oreo Matcha">
+          <h3>Oreo Matcha</h3>
+          <p>PHP 105</p>
+          <button type="button" data-drink="Oreo Matcha" data-price="105">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/seasaltlatte.jpg" alt="Sea Salt Latte">
+          <h3>Sea Salt Latte</h3>
+          <p>PHP 90</p>
+          <button type="button" data-drink="Sea Salt Latte" data-price="90">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/oreolatte.jpg" alt="Oreo Latte">
+          <h3>Oreo Latte</h3>
+          <p>PHP 95</p>
+          <button type="button" data-drink="Oreo Latte" data-price="95">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/milkymatcha.jpg" alt="Milky Matcha">
+          <h3>Milky Matcha</h3>
+          <p>PHP 95</p>
+          <button type="button" data-drink="Milky Matcha" data-price="95">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/cinnamonlatte.jpg" alt="Cinnamon Latte">
+          <h3>Cinnamon Latte</h3>
+          <p>PHP 90</p>
+          <button type="button" data-drink="Cinnamon Latte" data-price="90">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/spanishlatte.jpg" alt="Spanish Latte">
+          <h3>Spanish Latte</h3>
+          <p>PHP 80</p>
+          <button type="button" data-drink="Spanish Latte" data-price="80">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/strawberrylatt.jpg" alt="Strawberry Latte">
+          <h3>Strawberry Latte</h3>
+          <p>PHP 105</p>
+          <button type="button" data-drink="Strawberry Latte" data-price="105">Add to receipt</button>
+        </article>
+
+        <article class="product-card">
+          <img src="images/strawberrymilk.jpg" alt="Strawberry Milk">
+          <h3>Strawberry Milk</h3>
+          <p>PHP 100</p>
+          <button type="button" data-drink="Strawberry Milk" data-price="100">Add to receipt</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="receipt-section" id="receipt">
+      <aside class="receipt">
+        <h2>Receipt</h2>
+        <div class="receipt-top">
+          <strong>JAU&rsquo;Z BLEND</strong>
+          <span>Northville 15 Tiange, Cutud, Angeles City</span>
+          <span>09946864009</span>
+        </div>
+
+        <div class="receipt-line">
+          <span>Customer</span>
+          <input id="customer" name="customer" type="text" placeholder="Guest">
+        </div>
+
+        <div class="receipt-items" id="receiptItems">
+          <p class="empty-receipt">No items yet. Add drinks from the shop.</p>
+        </div>
+
+        <div class="receipt-line total">
+          <span>Total</span>
+          <strong id="receiptTotal">PHP 0</strong>
+        </div>
+
+        <p class="thanks" id="orderMessage">Review your receipt, then confirm your order.</p>
+        <button class="clear-button" id="clearReceipt" type="button">Clear Receipt</button>
+        <button class="confirm-button" id="confirmOrder" type="button">Confirm Order</button>
+      </aside>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p><strong>Location:</strong> Northville 15 Tiange, Cutud, Angeles City</p>
+      <p><strong>Hours:</strong> 6:00 PM - 11:00 PM Daily</p>
+      <p><strong>Phone:</strong> <a href="tel:09946864009">09946864009</a></p>
+      <p><strong>Email:</strong> <a href="mailto:Jau%27zblend@gmail.com">Jau&rsquo;zblend@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>JAU&rsquo;Z BLEND | Your perfect night coffee spot &#129294;</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
